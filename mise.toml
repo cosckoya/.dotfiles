@@ -10,7 +10,11 @@
 
 [tools]
 # Tools needed for linting and validation
-lua = "5.4"      # provides luac for Lua syntax checking
+lua = "5.4"            # provides luac for Lua syntax checking
+shellcheck = "latest"  # static analysis for shell scripts
+shfmt = "latest"       # shell formatter
+checkmake = "latest"   # Makefile linter (used by pre-commit)
+actionlint = "latest"  # GitHub Actions workflow linter
 # kitty not available in mise registry - install via system package manager
 
 [tasks]
