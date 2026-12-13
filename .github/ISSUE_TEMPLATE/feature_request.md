@@ -25,7 +25,7 @@ Other approaches you considered.
 
 ## Checklist
 
-- [ ] Follows existing conventions (`~/.agentic/rules/stacks/shell.rule.md`)
+- [ ] Follows existing conventions (`~/.config/opencode/rules/stacks/shell.rule.md`)
 - [ ] No emojis in code
 - [ ] Documentation updated
 - [ ] Searched existing issues

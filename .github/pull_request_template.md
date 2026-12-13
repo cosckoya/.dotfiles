@@ -25,7 +25,7 @@ Brief explanation of what changed and why.
 
 ## Checklist
 
-- [ ] Follows `~/.agentic/rules/stacks/shell.rule.md` conventions
+- [ ] Follows `~/.config/opencode/rules/stacks/shell.rule.md` conventions
 - [ ] Documentation updated
 - [ ] No secrets committed
 - [ ] No emojis in code

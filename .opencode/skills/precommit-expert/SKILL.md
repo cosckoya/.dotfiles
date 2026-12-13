@@ -10,9 +10,9 @@ license: MIT
 
 ## Global Rules Applied
 
-- Shell conventions & tool checks → `~/.agentic/rules/stacks/shell.rule.md`
-- Git workflow & commit standards → `~/.agentic/rules/universal/git-workflow.rule.md`
-- Communication: English-only, concise → `~/.agentic/rules/universal/communication.rule.md`
+- Shell conventions & tool checks → `~/.config/opencode/rules/stacks/shell.rule.md`
+- Git workflow & commit standards → `~/.config/opencode/rules/universal/git-workflow.rule.md`
+- Communication: English-only, concise → `~/.config/opencode/rules/universal/communication.rule.md`
 
 ## Core Responsibilities
 
@@ -40,7 +40,7 @@ license: MIT
 
 - `.pre-commit-config.yaml` — Hook definitions (source of truth)
 - `docs/pre-commit.dotfiles.md` — Installation, manual usage, troubleshooting
-- `~/.agentic/rules/stacks/shell.rule.md` — Tool guard patterns and graceful fallbacks
+- `~/.config/opencode/rules/stacks/shell.rule.md` — Tool guard patterns and graceful fallbacks
 
 ## Example Invocations
 

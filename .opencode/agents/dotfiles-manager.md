@@ -1,12 +1,22 @@
 ---
 description: Expert in Linux systems, Makefile automation, shell configurations (ZSH/Bash), tmux setups, and dotfiles architecture. Use proactively when working on configuration files, Makefile targets, or environment setup in the cosckoya/.dotfiles project.
 mode: subagent
-permission:
-  edit: allow
-  bash: allow
-  read: allow
-  grep: allow
-  glob: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
+  - action: read
+    resource: "*"
+    effect: allow
+  - action: grep
+    resource: "*"
+    effect: allow
+  - action: glob
+    resource: "*"
+    effect: allow
 ---
 
 # Dotfiles Manager Agent
