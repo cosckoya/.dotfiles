@@ -192,7 +192,7 @@ EXAMPLE USAGE:
 │                          ▲                                      │
 │                         ╱ ╲                                     │
 │                        ╱   ╲  RULES (Universal, Authoritative) │
-│                       ╱     ╲ ~/.agentic/rules/                 │
+│                       ╱     ╲ ~/.config/opencode/rules/                 │
 │                      ╱───────╲                                  │
 │                     ╱         ╲                                 │
 │                    ╱           ╲ DOCUMENTATION (This)           │

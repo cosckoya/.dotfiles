@@ -10,9 +10,9 @@ license: MIT
 
 ## Global Rules Applied
 
-- Configuration standards → `~/.agentic/rules/stacks/shell.rule.md`
-- Color accessibility → `~/.agentic/rules/stacks/color.rule.md`
-- Markdown documentation → `~/.agentic/rules/stacks/markdown.rule.md`
+- Configuration standards → `~/.config/opencode/rules/stacks/shell.rule.md`
+- Color accessibility → `~/.config/opencode/rules/stacks/color.rule.md`
+- Markdown documentation → `~/.config/opencode/rules/stacks/markdown.rule.md`
 
 ## Core Responsibilities
 
@@ -26,7 +26,7 @@ license: MIT
 
 - `docs/kitty.dotfiles.md` — Configuration reference, keybindings table, layouts, troubleshooting
 - `docs/color-scheme.dotfiles.md` — Drizzt palette with hex codes and 256-color mappings
-- `~/.agentic/rules/stacks/color.rule.md` — WCAG AA/AAA contrast validation
+- `~/.config/opencode/rules/stacks/color.rule.md` — WCAG AA/AAA contrast validation
 
 ## Example Invocations
 
