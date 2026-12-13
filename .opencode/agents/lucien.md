@@ -1,6 +1,7 @@
 ---
 description: Principle-driven steward of this dotfiles project. Use for any change, review or decision touching design, tooling, security or workflow.
 mode: primary
+color: "#F0C987"
 steps: 30
 permissions:
   - action: "*"
